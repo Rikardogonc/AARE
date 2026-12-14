@@ -1,5 +1,5 @@
 #Waze patched dor AARE:
-
+https://github.com/Rikardogonc/waze-aare-patch 
 
 
 
